@@ -1,0 +1,78 @@
+﻿<!--Examen-->
+    <UserControl x:Class="EcoWash.Views.PanelLavadorasView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        d:DataContext="{d:DesignInstance Type=viewmodels:PanelLavadorasViewModel, IsDesignTimeCreatable=False}"
+        xmlns:viewmodels="clr-namespace:EcoWash.ViewModels"
+        xmlns:i="clr-namespace:Microsoft.Xaml.Behaviors;assembly=Microsoft.Xaml.Behaviors"
+        xmlns:local="clr-namespace:EcoWash.Views"
+        mc:Ignorable="d"
+        Height="450" Width="800">
+        
+        <i:Interaction.Triggers>
+            <i:EventTrigger EventName="Loaded">
+                <i:InvokeCommandAction Command="{Binding CargarCommand}"/>
+            </i:EventTrigger>
+        </i:Interaction.Triggers>
+
+    <Grid>
+        <!-- ListBox con ItemTemplate -->
+        <StackPanel Grid.Row="1" Grid.Column="0">
+            <!-- Cabecera manual -->
+            <Grid Background="#EEE" Margin="0,0,0,5">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="200"/> 
+                    <ColumnDefinition Width="200"/> 
+                    <ColumnDefinition Width="Auto"/> 
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Id" FontWeight="Bold" Grid.Column="0" Margin="5,0"/>
+                <TextBlock Text="Localización" FontWeight="Bold" Grid.Column="1" Margin="5,0"/>
+                <TextBlock Text="IsOccupied" FontWeight="Bold" Grid.Column="2" Margin="5,0"/>
+            </Grid>
+
+            <ListBox x:Name="lbLavadoras" Height="220" ItemsSource="{Binding ListaLavadorasVisibles}" SelectedItem="{Binding LavadoraSelected}">
+                <!-- Indicamos al Binding, el elemento seleccionado para que se trabaje con el 
+                <i:Interaction.Triggers>
+                    <i:EventTrigger EventName="SelectionChanged">
+                        <i:InvokeCommandAction Command="{Binding SelectedItemChangedCommand}"  CommandParameter="{Binding ElementName=lbPeliculas, Path=SelectedItem}"/>
+                    </i:EventTrigger>
+                </i:Interaction.Triggers>-->
+
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <Border x:Name="FondoItem" Margin="2" Padding="5">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="200"/>
+                                    <ColumnDefinition Width="200"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+
+                                <TextBlock Text="{Binding Id}" Grid.Column="0" Margin="5,0"/>
+                                <TextBlock Text="{Binding TiendaAsociada.Nombre}" Grid.Column="1" Margin="5,0"/>
+
+                                <CheckBox IsChecked="{Binding IsOccupied, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" 
+                          Grid.Column="2" Margin="5,0" IsEnabled="False"/>
+                            </Grid>
+                        </Border>
+
+                        <DataTemplate.Triggers>
+                            <DataTrigger Binding="{Binding IsOccupied}" Value="False">
+                                <Setter TargetName="FondoItem" Property="Background" Value="Green"/>
+                            </DataTrigger>
+
+                            <DataTrigger Binding="{Binding IsOccupied}" Value="True">
+                                <Setter TargetName="FondoItem" Property="Background" Value="Red"/>
+                            </DataTrigger>
+                        </DataTemplate.Triggers>
+
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </StackPanel>
+    </Grid>
+</UserControl>
+<!--Examen-->

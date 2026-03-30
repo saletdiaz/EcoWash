@@ -1,0 +1,146 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EcoWash</name>
+    </assembly>
+    <members>
+        <member name="T:EcoWash.App">
+            <summary>
+            Interaction logic for App.xaml
+            </summary>
+            <summary>
+            App
+            </summary>
+        </member>
+        <member name="M:EcoWash.App.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:EcoWash.App.Main">
+            <summary>
+            Application Entry Point.
+            </summary>
+        </member>
+        <member name="T:EcoWash.Migrations.inicial">
+            <inheritdoc />
+        </member>
+        <member name="M:EcoWash.Migrations.inicial.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:EcoWash.Migrations.inicial.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:EcoWash.Migrations.inicial.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:EcoWash.Views.CrudClientView">
+            <summary>
+            Lógica de interacción para CrudClientView.xaml
+            </summary>
+            <summary>
+            CrudClientView
+            </summary>
+        </member>
+        <member name="M:EcoWash.Views.CrudClientView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:EcoWash.Views.PanelLavadorasView">
+            <summary>
+            Lógica de interacción para PanelLavadorasView.xaml
+            </summary>
+            <summary>
+            PanelLavadorasView
+            </summary>
+        </member>
+        <member name="M:EcoWash.Views.PanelLavadorasView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:EcoWash.Views.PanelTiendasView">
+            <summary>
+            Lógica de interacción para PanelTiendasView.xaml
+            </summary>
+            <summary>
+            PanelTiendasView
+            </summary>
+        </member>
+        <member name="M:EcoWash.Views.PanelTiendasView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:EcoWash.Views.PrincipalView">
+            <summary>
+            Lógica de interacción para PrincipalView.xaml
+            </summary>
+            <summary>
+            PrincipalView
+            </summary>
+        </member>
+        <member name="M:EcoWash.Views.PrincipalView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:EcoWash.Views.TiendasCrudView">
+            <summary>
+            Lógica de interacción para TiendasCrudView.xaml
+            </summary>
+            <summary>
+            TiendasCrudView
+            </summary>
+        </member>
+        <member name="M:EcoWash.Views.TiendasCrudView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:EcoWash.MainWindow">
+            <summary>
+            Interaction logic for MainWindow.xaml
+            </summary>
+            <summary>
+            MainWindow
+            </summary>
+        </member>
+        <member name="M:EcoWash.MainWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:XamlGeneratedNamespace.GeneratedInternalTypeHelper">
+            <summary>
+            GeneratedInternalTypeHelper
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateInstance(System.Type,System.Globalization.CultureInfo)">
+            <summary>
+            CreateInstance
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.GetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            GetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.SetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            SetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateDelegate(System.Type,System.Object,System.String)">
+            <summary>
+            CreateDelegate
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.AddEventHandler(System.Reflection.EventInfo,System.Object,System.Delegate)">
+            <summary>
+            AddEventHandler
+            </summary>
+        </member>
+    </members>
+</doc>

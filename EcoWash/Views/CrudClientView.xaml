@@ -1,0 +1,161 @@
+﻿<!--Examen-->
+    <UserControl x:Class="EcoWash.Views.CrudClientView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:i="clr-namespace:Microsoft.Xaml.Behaviors;assembly=Microsoft.Xaml.Behaviors"
+        xmlns:vr="clr-namespace:EcoWash.ValidationRules"
+        xmlns:local="clr-namespace:EcoWash.Views"
+        mc:Ignorable="d"
+        Height="450" Width="800">
+    <UserControl.Resources>
+
+        <!-- ErrorTemplate -->
+        <ControlTemplate x:Key="ValidationErrorTemplate">
+            <StackPanel>
+                <Border BorderBrush="Red" BorderThickness="1">
+                    <!-- Placeholder for the TextBox itself -->
+                    <AdornedElementPlaceholder x:Name="AdornedElement"/>
+                </Border>
+                <Border Background="White" BorderBrush="Red" Padding="4" BorderThickness="1,0,1,1" HorizontalAlignment="Left">
+                    <ItemsControl ItemsSource="{Binding}" HorizontalAlignment="Left">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding ErrorContent}" Foreground="Red"/>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </Border>
+            </StackPanel>
+        </ControlTemplate>
+
+        <Style TargetType="TextBlock">
+            <Setter Property="Margin" Value="0,6,0,2"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+        </Style>
+
+    </UserControl.Resources>
+
+    <!-- Cargamos los usuarios cuando se carga la Vista -->
+    <i:Interaction.Triggers>
+        <i:EventTrigger EventName="Loaded">
+            <i:InvokeCommandAction Command="{Binding CargarCommand}"/>
+        </i:EventTrigger>
+    </i:Interaction.Triggers>
+
+    <!-- DISEÑO PRINCIPAL -->
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- TITULO -->
+        <TextBlock Text="CRUD de Clientes"
+           FontSize="26"
+           FontWeight="SemiBold"
+           Foreground="#374151"
+           Margin="0,0,0,20" 
+           Grid.Row="0"/>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="260" />
+                <ColumnDefinition Width="220" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+
+            <!-- Listado de clientes -->
+            <Border Background="White"
+            BorderBrush="#E5E7EB"
+            BorderThickness="1"
+            Padding="10"
+            Margin="0,0,10,0"
+            Grid.Column="0">
+
+                <DockPanel>
+                    <TextBlock Text="Clientes" FontSize="18" DockPanel.Dock="Top" Margin="0,0,0,10"/>
+
+                    <Button Content="Nuevo Cliente" DockPanel.Dock="Bottom" Margin="0,10,0,0" Command="{Binding NuevoClienteCommand}"/>
+
+                    <ListBox Name="lbCliente" ItemsSource="{Binding ListaClientesVisibles}" SelectedItem="{Binding Selected}" DisplayMemberPath="FullName" >
+                        <!-- Indicamos al Binding, el elemento seleccionado para que se trabaje con el -->
+                        <i:Interaction.Triggers>
+                            <i:EventTrigger EventName="SelectionChanged">
+                                <i:InvokeCommandAction Command="{Binding SelectedItemChangedCommand}"  CommandParameter="{Binding ElementName=lbCliente, Path=SelectedItem}"/>
+                            </i:EventTrigger>
+                        </i:Interaction.Triggers>
+                    </ListBox>
+                </DockPanel>
+            </Border>
+
+            <!-- Vista detalle Cliente-->
+            <ScrollViewer RenderTransformOrigin="-0.5,0.482" Grid.ColumnSpan="2" Margin="10,-1,210,1" Grid.Column="1">
+                <StackPanel Name="FormPanel" Margin="10">
+
+                    <TextBlock Text="Detalle de los clientes." FontSize="20" Margin="0,0,0,10"/>
+                    <TextBlock Text="{Binding Selected.FullName}" FontSize="15" Margin="0,0,0,10" Foreground="#6B7280"/>
+
+                    <TextBlock Text="Nombre Completo"/>
+                    <TextBox Validation.ErrorTemplate="{StaticResource ValidationErrorTemplate}" Margin="0,0,0,10">
+                        <TextBox.Text>
+                            <Binding Path="FullName" UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <vr:StringValidationRule />
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                    <TextBlock Text="Dirección"/>
+                    <TextBox Validation.ErrorTemplate="{StaticResource ValidationErrorTemplate}" Margin="0,0,0,10">
+                        <TextBox.Text>
+                            <Binding Path="Address" UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <vr:StringValidationRule />
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                    <TextBlock Text="Telefono"/>
+                    <TextBox Validation.ErrorTemplate="{StaticResource ValidationErrorTemplate}" Margin="0,0,0,10">
+                        <TextBox.Text>
+                            <Binding Path="Phone" UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <vr:StringValidationRule />
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                    <TextBlock Text="Saldo $"/>
+                    <TextBox Validation.ErrorTemplate="{StaticResource ValidationErrorTemplate}" Margin="0,0,0,10">
+                        <TextBox.Text>
+                            <Binding Path="Saldo" UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <vr:RangoNumericoValidationRule Min="0" Max="99999" />
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                    <!-- ACCIONES -->
+                    <StackPanel Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0,20,0,0">
+
+                        <Button Content="Guardar"
+                    Width="100"
+                    Margin="0,0,10,0"
+                    Command="{Binding GuardarClienteCommand}" />
+
+                        <Button Content="Eliminar"
+                    Width="100"
+                    Command="{Binding BorrarClienteCommand}"/>
+                    </StackPanel>
+
+                </StackPanel>
+            </ScrollViewer>
+        </Grid>
+    </Grid>
+</UserControl>
+<!--Examen-->

@@ -1,0 +1,400 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\salero\\Desktop\\EcoWash\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\views\\crudclientview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\views\\crudclientview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\viewmodels\\crudclientesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\viewmodels\\crudclientesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\views\\crudclientview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\views\\crudclientview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\datos.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\datos.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\models\\tienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\models\\tienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\models\\lavadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\models\\lavadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\services\\servicelavadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\services\\servicelavadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\services\\serviceclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\services\\serviceclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\services\\servicetienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\services\\servicetienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\models\\ecowashdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\models\\ecowashdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\viewmodels\\panellavadorasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\viewmodels\\panellavadorasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\views\\tiendascrudview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\views\\tiendascrudview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\views\\paneltiendasview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\views\\paneltiendasview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\views\\panellavadorasview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\views\\panellavadorasview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\viewmodels\\tiendascrudviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\viewmodels\\tiendascrudviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\viewmodels\\paneltiendasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\viewmodels\\paneltiendasviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\views\\panellavadorasview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\views\\panellavadorasview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\validationrules\\stringvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\validationrules\\stringvalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\validationrules\\rangonumericovalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\validationrules\\rangonumericovalidationrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|c:\\users\\salero\\desktop\\ecowash\\ecowash\\datos.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{B5EACEA4-86A4-48D6-9EDC-D7D2F5E5CED6}|EcoWash\\EcoWash.csproj|solutionrelative:ecowash\\datos.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 236,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "EcoWash\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Models\\Client.cs",
+              "RelativeToolTip": "EcoWash\\Models\\Client.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwBgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:14:25.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServiceLavadora.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Services\\ServiceLavadora.cs",
+              "RelativeDocumentMoniker": "EcoWash\\Services\\ServiceLavadora.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Services\\ServiceLavadora.cs",
+              "RelativeToolTip": "EcoWash\\Services\\ServiceLavadora.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:21:00.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Lavadora.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Models\\Lavadora.cs",
+              "RelativeDocumentMoniker": "EcoWash\\Models\\Lavadora.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Models\\Lavadora.cs",
+              "RelativeToolTip": "EcoWash\\Models\\Lavadora.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:12:49.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ServiceTienda.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Services\\ServiceTienda.cs",
+              "RelativeDocumentMoniker": "EcoWash\\Services\\ServiceTienda.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Services\\ServiceTienda.cs",
+              "RelativeToolTip": "EcoWash\\Services\\ServiceTienda.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwGYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T15:11:33.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrudClientesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ViewModels\\CrudClientesViewModel.cs",
+              "RelativeDocumentMoniker": "EcoWash\\ViewModels\\CrudClientesViewModel.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ViewModels\\CrudClientesViewModel.cs",
+              "RelativeToolTip": "EcoWash\\ViewModels\\CrudClientesViewModel.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:40:46.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "datos.sql ",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\datos.sql",
+              "RelativeDocumentMoniker": "EcoWash\\datos.sql",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\datos.sql",
+              "RelativeToolTip": "EcoWash\\datos.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-27T14:13:51.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CrudClientView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\CrudClientView.xaml.cs",
+              "RelativeDocumentMoniker": "EcoWash\\Views\\CrudClientView.xaml.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\CrudClientView.xaml.cs",
+              "RelativeToolTip": "EcoWash\\Views\\CrudClientView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T15:12:23.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrudClientView.xaml",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\CrudClientView.xaml",
+              "RelativeDocumentMoniker": "EcoWash\\Views\\CrudClientView.xaml",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\CrudClientView.xaml",
+              "RelativeToolTip": "EcoWash\\Views\\CrudClientView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-27T15:08:20.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Tienda.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Models\\Tienda.cs",
+              "RelativeDocumentMoniker": "EcoWash\\Models\\Tienda.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Models\\Tienda.cs",
+              "RelativeToolTip": "EcoWash\\Models\\Tienda.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwCkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:16:17.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceClient.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Services\\ServiceClient.cs",
+              "RelativeDocumentMoniker": "EcoWash\\Services\\ServiceClient.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Services\\ServiceClient.cs",
+              "RelativeToolTip": "EcoWash\\Services\\ServiceClient.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvxkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:18:02.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EcoWashDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Models\\EcoWashDbContext.cs",
+              "RelativeDocumentMoniker": "EcoWash\\Models\\EcoWashDbContext.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Models\\EcoWashDbContext.cs",
+              "RelativeToolTip": "EcoWash\\Models\\EcoWashDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:19:27.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "EcoWash\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "EcoWash\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAFMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:22:27.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PanelLavadorasViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ViewModels\\PanelLavadorasViewModel.cs",
+              "RelativeDocumentMoniker": "EcoWash\\ViewModels\\PanelLavadorasViewModel.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ViewModels\\PanelLavadorasViewModel.cs",
+              "RelativeToolTip": "EcoWash\\ViewModels\\PanelLavadorasViewModel.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwDQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:24:27.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TiendasCrudView.xaml",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\TiendasCrudView.xaml",
+              "RelativeDocumentMoniker": "EcoWash\\Views\\TiendasCrudView.xaml",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\TiendasCrudView.xaml",
+              "RelativeToolTip": "EcoWash\\Views\\TiendasCrudView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-27T16:23:56.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PanelTiendasView.xaml",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\PanelTiendasView.xaml",
+              "RelativeDocumentMoniker": "EcoWash\\Views\\PanelTiendasView.xaml",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\PanelTiendasView.xaml",
+              "RelativeToolTip": "EcoWash\\Views\\PanelTiendasView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-27T15:33:57.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PanelLavadorasView.xaml",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\PanelLavadorasView.xaml",
+              "RelativeDocumentMoniker": "EcoWash\\Views\\PanelLavadorasView.xaml",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\PanelLavadorasView.xaml",
+              "RelativeToolTip": "EcoWash\\Views\\PanelLavadorasView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-27T15:08:03.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PanelTiendasViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ViewModels\\PanelTiendasViewModel.cs",
+              "RelativeDocumentMoniker": "EcoWash\\ViewModels\\PanelTiendasViewModel.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ViewModels\\PanelTiendasViewModel.cs",
+              "RelativeToolTip": "EcoWash\\ViewModels\\PanelTiendasViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:35:27.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TiendasCrudViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ViewModels\\TiendasCrudViewModel.cs",
+              "RelativeDocumentMoniker": "EcoWash\\ViewModels\\TiendasCrudViewModel.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ViewModels\\TiendasCrudViewModel.cs",
+              "RelativeToolTip": "EcoWash\\ViewModels\\TiendasCrudViewModel.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvzUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:43:03.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "EcoWash\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "EcoWash\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-27T14:33:32.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PanelLavadorasView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\PanelLavadorasView.xaml.cs",
+              "RelativeDocumentMoniker": "EcoWash\\Views\\PanelLavadorasView.xaml.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\Views\\PanelLavadorasView.xaml.cs",
+              "RelativeToolTip": "EcoWash\\Views\\PanelLavadorasView.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwBMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T15:17:50.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StringValidationRule.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ValidationRules\\StringValidationRule.cs",
+              "RelativeDocumentMoniker": "EcoWash\\ValidationRules\\StringValidationRule.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ValidationRules\\StringValidationRule.cs",
+              "RelativeToolTip": "EcoWash\\ValidationRules\\StringValidationRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:22:17.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RangoNumericoValidationRule.cs",
+              "DocumentMoniker": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ValidationRules\\RangoNumericoValidationRule.cs",
+              "RelativeDocumentMoniker": "EcoWash\\ValidationRules\\RangoNumericoValidationRule.cs",
+              "ToolTip": "C:\\Users\\salero\\Desktop\\EcoWash\\EcoWash\\ValidationRules\\RangoNumericoValidationRule.cs",
+              "RelativeToolTip": "EcoWash\\ValidationRules\\RangoNumericoValidationRule.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:22:12.602Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
